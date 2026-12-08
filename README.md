@@ -33,6 +33,8 @@ Play a 5x5 minichess game against my AI agent! It's similar to Leela / AlphaZero
 - **MCTS:** network outputs are used in Monte Carlo Tree Search to evaluate the best move in any position.
 - **Background:** I always loved chess, and have wanted to make an AlphaZero style chess player for a long time. When my Machine Learning class had an open-ended final project, I took it!
 
+→ [Repo](https://github.com/kam-rab/minichess)
+
 ### Scrabble AI
 
 A Scrabble engine that finds every legal move on the board and ranks them with a neural network trained by self-play.
