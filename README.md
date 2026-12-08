@@ -25,13 +25,21 @@ A composite index of structural power across **831 U.S. occupations**, used to m
 
 ## Personal projects
 
+### Minichess
+
+Play a 5x5 minichess game against my AI agent! It's similar to Leela / AlphaZero, and fully handwritten (using only Numpy).
+
+- **Agents:** a MLP shared trunk split into value, policy, and moves-left heads predicts the corresponding value, best moves, and number of moves left for any given game state.
+- **MCTS:** network outputs are used in Monte Carlo Tree Search to evaluate the best move in any position.
+- **Background:** I always loved chess, and have wanted to make an AlphaZero style chess player for a long time. When my Machine Learning class had an open-ended final project, I took it!
+
 ### Scrabble AI
 
 A Scrabble engine that finds every legal move on the board and ranks them with a neural network trained by self-play.
 
 - **Move generation:** the dictionary is compiled into a GADDAG, which lets the solver list every legal play for a rack, blanks included, in one pass.
 - **Move ranking:** a hybrid CNN + MLP network in PyTorch predicts each move's score margin for the rest of the game, then a one-step expectiminimax lookahead over possible opponent racks refines the top picks.
-- **Training:** distributed self-play on a CPU cluster. The final model wins 55–65% of games against a greedy player that always takes the highest-scoring move.
+- **Background:** I like playing scrabble, and I built this after the New York Times released Crossplay so I could beat my friends. It worked 😅
 
 → [Repo](https://github.com/kam-rab/Scrabble-AI)
 
