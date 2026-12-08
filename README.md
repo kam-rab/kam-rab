@@ -37,7 +37,7 @@ Play a 5x5 minichess game against my AI agent! It's similar to Leela / AlphaZero
 
 ### Scrabble AI
 
-A Scrabble engine that finds every legal move on the board and ranks them with a neural network trained by self-play.
+Win your next Scrabble game with an engine that finds the best moves for any position! It calculates every legal move on the board and scores them with a neural network trained by self-play.
 
 - **Move generation:** the dictionary is compiled into a GADDAG, which lets the solver list every legal play for a rack, blanks included, in one pass.
 - **Move ranking:** a hybrid CNN + MLP network in PyTorch predicts each move's score margin for the rest of the game, then a one-step expectiminimax lookahead over possible opponent racks refines the top picks.
@@ -47,10 +47,10 @@ A Scrabble engine that finds every legal move on the board and ranks them with a
 
 ### Snake Bot
 
-A bot that beats the Google snake game by reading the screen and sending its own keypresses.
+A bot that beats the Google snake game for you! By reading the screen and sending its own keypresses.
 
-- **Strategy:** follows a Hamiltonian path that visits every tile, and uses A* to take safe shortcuts to the apple.
-- **Vision:** captures the screen to find the board, the apple, and the snake's length, then plays in real time.
+- **Strategy:** it uses A* to find shortcuts to the apple from a Hamiltonian path that visits every tile on the board.
+- **Vision:** real-time screenshots find the board, the apple, and the snake's length, then plays in time.
 - **Background:** started in 2021 as a reinforcement learning project. I switched to path planning after the RL model proved slow to train and worse at actually winning.
 
 → [Repo](https://github.com/kam-rab/snake-bot)
