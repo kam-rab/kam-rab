@@ -50,7 +50,7 @@ Win your next Scrabble game with an engine that finds the best moves for any pos
 A bot that beats the Google snake game for you! By reading the screen and sending its own keypresses.
 
 - **Strategy:** it uses A* to find shortcuts to the apple from a Hamiltonian path that visits every tile on the board.
-- **Vision:** real-time screenshots find the board, the apple, and the snake's length, then plays in time.
+- **Vision:** real-time screenshots find the board, the apple, and the snake's length, then plays in real time.
 - **Background:** started in 2021 as a reinforcement learning project. I switched to path planning after the RL model proved slow to train and worse at actually winning.
 
 → [Repo](https://github.com/kam-rab/snake-bot)
