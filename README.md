@@ -1,4 +1,4 @@
-## Hi, I'm Kam 
+### Hi, I'm Kam 
 
 I'm an Economics major at Northwestern University ('27) with minors in Artificial Intelligence, Mathematics, and Legal Studies. I code for research, and I've also been working on personal projects, for fun, since high school! Below you can find some of my projects. I particularly love working on AI... both analyzing its impact on the world, and creating it myself!
 
@@ -7,7 +7,7 @@ I'm an Economics major at Northwestern University ('27) with minors in Artificia
 
 ---
 
-## Research
+# Research
 
 ## [Occupational Power Index (OPI)](https://github.com/occupational-power)
 
@@ -23,7 +23,7 @@ A composite index of structural power across **831 U.S. occupations**, used to m
 
 ---
 
-## Personal projects
+# Personal projects
 
 ## [Minichess](https://github.com/kam-rab/minichess)
 
