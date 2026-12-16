@@ -9,7 +9,7 @@ I'm an Economics major at Northwestern University ('27) with minors in Artificia
 
 ## Research
 
-### [Occupational Power Index (OPI)](https://github.com/occupational-power)
+## [Occupational Power Index (OPI)](https://github.com/occupational-power)
 
 A composite index of structural power across **831 U.S. occupations**, used to map who is protected, and who is exposed, as AI reshapes work.
 
@@ -25,7 +25,7 @@ A composite index of structural power across **831 U.S. occupations**, used to m
 
 ## Personal projects
 
-### [Minichess](https://github.com/kam-rab/minichess)
+## [Minichess](https://github.com/kam-rab/minichess)
 
 Play a 5x5 minichess game against my AI agent! It's fully handwritten (only using Numpy!), structured similar to Leela / AlphaZero.
 
@@ -36,7 +36,7 @@ Play a 5x5 minichess game against my AI agent! It's fully handwritten (only usin
 - **MCTS:** network outputs are used in Monte Carlo Tree Search to evaluate the best move in any position.
 - **Background:** I always loved chess, and have wanted to make an AlphaZero style chess player for a long time. When my Machine Learning class had an open-ended final project, I took it!
 
-### [Scrabble AI](https://github.com/kam-rab/Scrabble-AI)
+## [Scrabble AI](https://github.com/kam-rab/Scrabble-AI)
 
 Win your next Scrabble game with an engine that finds the best moves for any position! It calculates every legal move on the board and scores them with a neural network trained by self-play.
 
@@ -48,7 +48,7 @@ Win your next Scrabble game with an engine that finds the best moves for any pos
 - **Move ranking:** a hybrid CNN + MLP network in PyTorch predicts each move's score margin for the rest of the game, then a one-step expectiminimax lookahead over possible opponent racks refines the top picks.
 - **Background:** I like playing scrabble, and I built this after the New York Times released Crossplay so I could beat my friends. It worked 😅
 
-### [Snake Bot](https://github.com/kam-rab/snake-bot)
+## [Snake Bot](https://github.com/kam-rab/snake-bot)
 
 A bot that beats the Google snake game for you! By reading the screen and sending its own keypresses.
 
