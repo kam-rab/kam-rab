@@ -31,7 +31,7 @@ Play a 5x5 minichess game against my AI agent! It's fully handwritten (only usin
 
 <img src="minichess_icon.png" width="400">
 
-#### Super Brief Details
+#### Super brief details
 - **Agents:** a MLP shared trunk split into value, policy, and moves-left heads predicts the corresponding value, best moves, and number of moves left for any given game state.
 - **MCTS:** network outputs are used in Monte Carlo Tree Search to evaluate the best move in any position.
 - **Background:** I always loved chess, and have wanted to make an AlphaZero style chess player for a long time. When my Machine Learning class had an open-ended final project, I took it!
@@ -42,7 +42,7 @@ Win your next Scrabble game with an engine that finds the best moves for any pos
 
 <img src="scrabble_icon.png" width="400">
 
-#### Super Brief Details
+#### Super brief details
 
 - **Move generation:** the dictionary is compiled into a GADDAG, which lets the solver list every legal play for a rack, blanks included, in one pass.
 - **Move ranking:** a hybrid CNN + MLP network in PyTorch predicts each move's score margin for the rest of the game, then a one-step expectiminimax lookahead over possible opponent racks refines the top picks.
@@ -54,7 +54,7 @@ A bot that beats the Google snake game for you! By reading the screen and sendin
 
 <img src="snake_icon.png" width="400">
 
-#### Super Brief Details
+#### Super brief details
 
 - **Strategy:** it uses A* to find shortcuts to the apple from a Hamiltonian path that visits every tile on the board.
 - **Vision:** real-time screenshots find the board, the apple, and the snake's length, then plays in real time.
